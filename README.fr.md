@@ -53,15 +53,6 @@ Les captures ci-dessous montrent l’interface française. Bouftou est aussi dis
   </tr>
 </table>
 
-<p align="center">
-  <img src="images/1-forgemagie.jpg" width="49%" alt="Forgemagie intelligente">
-  <img src="images/2-stuffer.jpg" width="49%" alt="Création d’équipements">
-  <img src="images/3-encyclopedie.jpg" width="49%" alt="Encyclopédie des objets">
-  <img src="images/4-zones-rentables.jpg" width="49%" alt="Zones de farm rentables">
-  <img src="images/5-hotel-de-vente.jpg" width="49%" alt="Veille du marché">
-  <img src="images/6-almanax.jpg" width="49%" alt="Almanax">
-</p>
-
 ## ✨ Fonctionnalités
 
 - **Français, anglais et espagnol :** change de langue dans les Paramètres ou avec le drapeau de la barre de gauche du jeu.
@@ -73,7 +64,7 @@ Les captures ci-dessous montrent l’interface française. Bouftou est aussi dis
 - **Stuffer :** prépare tes équipements, compare les caractéristiques et les dégâts des sorts, et utilise l’optimiseur pour trouver un stuff adapté à ta classe.
 - **Zones rentables :** compare les zones de farm selon les prix du marché de ton serveur.
 - **Veille du marché :** suis les prix, les possibilités d’investissement et les offres qui passent sous les tiennes.
-- **Almanax :** consulte les offrandes du jour et le calendrier, et prépare ta liste de courses. L’offrande automatique est temporairement désactivée.
+- **Almanax :** consulte les offrandes du jour et le calendrier, et prépare ta liste de courses.
 - **Guides des donjons :** mécaniques des boss, sorts, résistances, accès et butins, avec 97 stratégies traduites en anglais et en espagnol.
 - **Skinator :** essaie chapeaux, capes, boucliers, familiers et couleurs sur ton personnage, puis garde tes tenues préférées.
 - **Multicompte et écran partagé :** organise tes personnages en onglets ou en écran partagé, sur Windows, Mac et Linux.

@@ -53,15 +53,6 @@ Las capturas de abajo muestran la interfaz francesa. Bouftou también está disp
   </tr>
 </table>
 
-<p align="center">
-  <img src="images/1-forgemagie.jpg" width="49%" alt="Forjamagia inteligente">
-  <img src="images/2-stuffer.jpg" width="49%" alt="Simulador de equipos">
-  <img src="images/3-encyclopedie.jpg" width="49%" alt="Enciclopedia de objetos">
-  <img src="images/4-zones-rentables.jpg" width="49%" alt="Zonas de farmeo rentables">
-  <img src="images/5-hotel-de-vente.jpg" width="49%" alt="Seguimiento del mercadillo">
-  <img src="images/6-almanax.jpg" width="49%" alt="Almanax">
-</p>
-
 ## ✨ Funciones
 
 - **Español, inglés y francés:** cambia de idioma en Configuración o con la bandera de la barra izquierda del juego.
@@ -73,7 +64,7 @@ Las capturas de abajo muestran la interfaz francesa. Bouftou también está disp
 - **Stuffer, simulador de equipos:** prepara tus equipos, compara características y daños de hechizos, y usa el optimizador para encontrar una combinación para tu clase.
 - **Zonas rentables:** compara zonas de farmeo según los precios del mercadillo de tu servidor.
 - **Seguimiento del mercadillo:** sigue los precios, las oportunidades de inversión y las ofertas que bajan de las tuyas.
-- **Almanax:** consulta las ofrendas del día y el calendario, y prepara tu lista de compras. La ofrenda automática está desactivada temporalmente.
+- **Almanax:** consulta las ofrendas del día y el calendario, y prepara tu lista de compras.
 - **Guías de mazmorras:** mecánicas de los jefes, hechizos, resistencias, acceso y botín, con 97 estrategias traducidas al inglés y al español.
 - **Skinator:** prueba sombreros, capas, escudos, mascotas y colores en tu personaje, y guarda tus apariencias favoritas.
 - **Multicuenta y pantalla dividida:** organiza tus personajes en pestañas o en pantalla dividida, en Windows, Mac y Linux.

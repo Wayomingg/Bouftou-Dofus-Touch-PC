@@ -53,15 +53,6 @@ The screenshots below show the French interface. Bouftou is also available in En
   </tr>
 </table>
 
-<p align="center">
-  <img src="images/1-forgemagie.jpg" width="49%" alt="Smart forgemaging">
-  <img src="images/2-stuffer.jpg" width="49%" alt="Gear builder">
-  <img src="images/3-encyclopedie.jpg" width="49%" alt="Item encyclopedia">
-  <img src="images/4-zones-rentables.jpg" width="49%" alt="Profitable farming zones">
-  <img src="images/5-hotel-de-vente.jpg" width="49%" alt="Market tracking">
-  <img src="images/6-almanax.jpg" width="49%" alt="Almanax">
-</p>
-
 ## ✨ Features
 
 - **English, French and Spanish:** switch languages in Settings or with the flag in the game's left sidebar.
@@ -73,7 +64,7 @@ The screenshots below show the French interface. Bouftou is also available in En
 - **Stuffer gear builder:** plan equipment, compare stats and spell damage, and use the gear optimizer to find a setup for your class.
 - **Profitable farming zones:** compare areas using your server's market prices.
 - **Market tracking:** follow prices, investment opportunities and listings that undercut yours.
-- **Almanax:** check daily offerings, browse the calendar and prepare a shopping list. Automatic offerings are temporarily disabled.
+- **Almanax:** check daily offerings, browse the calendar and prepare a shopping list.
 - **Dungeon guides:** boss mechanics, spells, resistances, access and loot, with 97 strategies translated into English and Spanish.
 - **Skinator:** try hats, capes, shields, pets and character colors, then save your favorite looks.
 - **Multi-account tabs and split screen:** organize your characters in one desktop interface on Windows, Mac and Linux.
