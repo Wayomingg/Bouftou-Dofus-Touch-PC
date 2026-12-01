@@ -20,7 +20,7 @@
 [![Descargar para Mac](https://img.shields.io/badge/Descargar-Mac-333333?style=for-the-badge&logo=apple&logoColor=white)](#instalacion)
 [![Descargar para Linux](https://img.shields.io/badge/Descargar-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)][telechargement-linux]
 
-[![Verificar en VirusTotal](https://img.shields.io/badge/Verificar%20en-VirusTotal-394EFF?style=for-the-badge&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/531406a721314be0dc3e8fc394381c0a6ab12dc4ebc39542d1617d44370891c3)
+[![Verificar en VirusTotal](https://img.shields.io/badge/Verificar%20en-VirusTotal-394EFF?style=for-the-badge&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/63b4e887b1e8c5909ec5b662deba57275233412f94901f10a63933c2437877a2)
 
 </div>
 
@@ -149,6 +149,6 @@ Si no coincide con la huella publicada, no abras el archivo y contáctanos en Di
 
 </div>
 
-[telechargement-mac-apple]: https://bouftou-boutique.discord-boutique.workers.dev/telecharger/installateur/0.4.42/Bouftou-0.4.42-mac-arm64.dmg
-[telechargement-mac-intel]: https://bouftou-boutique.discord-boutique.workers.dev/telecharger/installateur/0.4.42/Bouftou-0.4.42-mac-x64.dmg
-[telechargement-linux]: https://bouftou-boutique.discord-boutique.workers.dev/telecharger/installateur/0.4.42/Bouftou-0.4.42-linux-x64.AppImage
+[telechargement-mac-apple]: https://bouftou-boutique.discord-boutique.workers.dev/telecharger/installateur/0.5.0/Bouftou-0.5.0-mac-arm64.dmg
+[telechargement-mac-intel]: https://bouftou-boutique.discord-boutique.workers.dev/telecharger/installateur/0.5.0/Bouftou-0.5.0-mac-x64.dmg
+[telechargement-linux]: https://bouftou-boutique.discord-boutique.workers.dev/telecharger/installateur/0.5.0/Bouftou-0.5.0-linux-x64.AppImage
