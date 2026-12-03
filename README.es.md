@@ -24,9 +24,6 @@
 
 </div>
 
-> [!NOTE]
-> **Bouftou no es un servidor privado.** Juegas al verdadero Dofus Touch en **los servidores oficiales de Ankama**, con tu cuenta y tus personajes habituales. Tu progreso es el mismo que en tu teléfono.
-
 > [!IMPORTANT]
 > **Cuidado con las copias.** Las fuentes oficiales de descarga son **este repositorio** y el **[Discord de Bouftou](https://discord.gg/EmYwPHEqZH)**. Nunca compartas tu contraseña de Ankama ni tu código Shield con nadie.
 
