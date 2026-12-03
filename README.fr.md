@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/carrousel.webp" alt="Bouftou — Dofus Touch sur PC, Mac et Linux" width="100%">
+<img src="images/carrousel-v2.webp" alt="Bouftou — Dofus Touch sur PC, Mac et Linux" width="100%">
 
 <a id="francais"></a>
 
@@ -45,7 +45,7 @@ Les captures ci-dessous montrent l’interface française. Bouftou est aussi dis
     <td width="50%"><img src="images/skinator.jpg" alt="Skinator, cabine d’essayage des apparats"><br><sub><b>✨ Skinator</b> : essaie les apparats sur ton personnage.</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="images/lanceur.jpg" alt="Lanceur de Bouftou"><br><sub><b>🚀 Lanceur</b> : tes jeux, tes personnages et tes outils avant d’entrer en jeu.</sub></td>
+    <td width="50%"><img src="images/lanceur-v2.jpg" alt="Lanceur de Bouftou"><br><sub><b>🚀 Lanceur</b> : tes jeux, tes personnages et tes outils avant d’entrer en jeu.</sub></td>
     <td width="50%"><img src="images/en-jeu.jpg" alt="Dofus Touch dans Bouftou"><br><sub><b>🎮 En jeu</b> : onglets des personnages, outils dans la barre de gauche et mini-carte.</sub></td>
   </tr>
 </table>

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/carrousel.webp" alt="Bouftou — Dofus Touch en PC, Mac y Linux" width="100%">
+<img src="images/carrousel-v2.webp" alt="Bouftou — Dofus Touch en PC, Mac y Linux" width="100%">
 
 <a id="espanol"></a>
 
@@ -45,7 +45,7 @@ Las capturas de abajo muestran la interfaz francesa. Bouftou también está disp
     <td width="50%"><img src="images/skinator.jpg" alt="Skinator, probador de apariencias"><br><sub><b>✨ Skinator</b>: prueba apariencias en tu personaje.</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="images/lanceur.jpg" alt="Launcher de Bouftou"><br><sub><b>🚀 Launcher</b>: tus juegos, personajes y herramientas antes de entrar al juego.</sub></td>
+    <td width="50%"><img src="images/lanceur-v2.jpg" alt="Launcher de Bouftou"><br><sub><b>🚀 Launcher</b>: tus juegos, personajes y herramientas antes de entrar al juego.</sub></td>
     <td width="50%"><img src="images/en-jeu.jpg" alt="Dofus Touch en Bouftou"><br><sub><b>🎮 En juego</b>: pestañas de personajes, herramientas en la barra izquierda y minimapa.</sub></td>
   </tr>
 </table>

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/carrousel.webp" alt="Bouftou — Dofus Touch on PC, Mac and Linux" width="100%">
+<img src="images/carrousel-v2.webp" alt="Bouftou — Dofus Touch on PC, Mac and Linux" width="100%">
 
 <a id="english"></a>
 
@@ -45,7 +45,7 @@ The screenshots below show the French interface. Bouftou is also available in En
     <td width="50%"><img src="images/skinator.jpg" alt="Skinator cosmetics fitting room"><br><sub><b>✨ Skinator</b>: try cosmetics on your character.</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="images/lanceur.jpg" alt="Bouftou launcher"><br><sub><b>🚀 Launcher</b>: your games, characters and tools before entering the game.</sub></td>
+    <td width="50%"><img src="images/lanceur-v2.jpg" alt="Bouftou launcher"><br><sub><b>🚀 Launcher</b>: your games, characters and tools before entering the game.</sub></td>
     <td width="50%"><img src="images/en-jeu.jpg" alt="Dofus Touch running in Bouftou"><br><sub><b>🎮 In game</b>: character tabs, tools in the left sidebar and the minimap.</sub></td>
   </tr>
 </table>
